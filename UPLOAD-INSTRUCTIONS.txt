@@ -1,0 +1,65 @@
+KRONATRIX GITHUB UPLOAD INSTRUCTIONS
+
+Project:
+KRONATRIX AI.SEO Authority Network
+
+Repo name:
+kronatrix-ai-seo-network
+
+Repo description:
+KRONATRIX AI.SEO Authority Network hub connecting KRONATRIX websites, GPTs, forms, niche authority sites and AI visibility resources in one AI-readable map.
+
+Final URL:
+https://network.kronatrix.co.uk/
+
+CNAME content:
+network.kronatrix.co.uk
+
+STEP 1
+Unzip the ZIP.
+
+STEP 2
+Open the folder named:
+kronatrix-ai-seo-network
+
+STEP 3
+Select every file inside the folder.
+
+STEP 4
+Drag all selected files into GitHub's Upload files screen.
+
+STEP 5
+Wait until GitHub shows every file in the list.
+
+STEP 6
+Click Commit changes.
+
+STEP 7
+Enable GitHub Pages from:
+main branch / root folder
+
+STEP 8
+Add this DNS CNAME record in GoDaddy or Namecheap:
+
+Type: CNAME
+Host: network
+Points to: kronatrixai.github.io
+TTL: Default / 1 hour
+
+STEP 9
+Add this GitHub Pages custom domain:
+network.kronatrix.co.uk
+
+STEP 10
+Submit this sitemap in Google Search Console:
+https://network.kronatrix.co.uk/sitemap.xml
+
+STEP 11
+Request indexing for the homepage:
+https://network.kronatrix.co.uk/
+
+IMPORTANT
+Do not create an assets folder.
+Do not move the images.
+Do not rename files.
+All image files must stay beside index.html.
